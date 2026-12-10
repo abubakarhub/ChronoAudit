@@ -1,0 +1,41 @@
+{
+  "name": "chronoaudit-pipeline",
+  "description": "ChronoAudit: Bronze -> Silver (+SCD2 history) -> Gold -> snapshot, evaluation and policy backtest for one batch. Run once with batch_id=batch_1, then again with batch_id=batch_2. Five tasks in a chain, within the Free Edition limit of 5 concurrent job tasks.",
+  "max_concurrent_runs": 1,
+  "parameters": [
+    {"name": "batch_id", "default": "batch_1"},
+    {"name": "catalog", "default": ""},
+    {"name": "schema", "default": "chronoaudit"}
+  ],
+  "git_source": {
+    "git_url": "https://github.com/<your-github-user>/chronoaudit",
+    "git_provider": "gitHub",
+    "git_branch": "main"
+  },
+  "tasks": [
+    {
+      "task_key": "setup",
+      "notebook_task": {"notebook_path": "notebooks/00_setup", "source": "GIT"}
+    },
+    {
+      "task_key": "ingest",
+      "depends_on": [{"task_key": "setup"}],
+      "notebook_task": {"notebook_path": "notebooks/01_ingest", "source": "GIT"}
+    },
+    {
+      "task_key": "transform",
+      "depends_on": [{"task_key": "ingest"}],
+      "notebook_task": {"notebook_path": "notebooks/02_transform", "source": "GIT"}
+    },
+    {
+      "task_key": "gold",
+      "depends_on": [{"task_key": "transform"}],
+      "notebook_task": {"notebook_path": "notebooks/03_gold", "source": "GIT"}
+    },
+    {
+      "task_key": "snapshot_simulation",
+      "depends_on": [{"task_key": "gold"}],
+      "notebook_task": {"notebook_path": "notebooks/04_snapshot_simulation", "source": "GIT"}
+    }
+  ]
+}

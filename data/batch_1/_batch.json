@@ -1,0 +1,16 @@
+{
+  "batch_id": "batch_1",
+  "recorded_at": "2026-01-05 18:00:00",
+  "seed": 42,
+  "scale": 1.0,
+  "row_counts": {
+    "departments": 20,
+    "vendors": 100,
+    "products": 60,
+    "policies": 3,
+    "contracts": 500,
+    "invoice_lines": 10000,
+    "payments": 8000,
+    "expenses": 5000
+  }
+}

@@ -1,0 +1,61 @@
+product_id,name,category,list_price
+P001,Laptop,IT Hardware,8941.44
+P002,Monitor 27in,IT Hardware,67099.19
+P003,Docking Station,IT Hardware,63900.25
+P004,Network Switch,IT Hardware,52031.57
+P005,Wireless Access Point,IT Hardware,29879.67
+P006,Desktop Workstation,IT Hardware,60558.87
+P007,Rack Server Blade,IT Hardware,17147.28
+P008,UPS Unit,IT Hardware,43650.75
+P009,Conference Camera,IT Hardware,45205.34
+P010,Tablet,IT Hardware,86212.91
+P011,Office Suite Seat,Software Licences,35282.41
+P012,Design Tool Seat,Software Licences,12008.78
+P013,Antivirus Seat,Software Licences,21022.27
+P014,BI Tool Seat,Software Licences,8788.77
+P015,Project Tool Seat,Software Licences,36679.86
+P016,Database Licence,Software Licences,35079.71
+P017,Backup Licence,Software Licences,13340.90
+P018,VPN Seat,Software Licences,26280.08
+P019,Code Repository Seat,Software Licences,25140.87
+P020,Ticketing Seat,Software Licences,7807.89
+P021,A4 Paper Ream,Office Supplies,1918.15
+P022,Toner Cartridge,Office Supplies,1371.48
+P023,Notebook Pack,Office Supplies,1957.63
+P024,Pen Box,Office Supplies,1349.37
+P025,Stapler,Office Supplies,51.40
+P026,File Folder Pack,Office Supplies,844.18
+P027,Whiteboard Marker Set,Office Supplies,97.72
+P028,Desk Organiser,Office Supplies,2326.29
+P029,Label Roll,Office Supplies,2202.87
+P030,Envelope Pack,Office Supplies,2087.58
+P031,Office Chair,Facilities,8034.10
+P032,Standing Desk,Facilities,1919.17
+P033,Air Purifier,Facilities,22011.24
+P034,Water Dispenser,Facilities,23700.26
+P035,Filing Cabinet,Facilities,2598.51
+P036,LED Panel,Facilities,12406.77
+P037,Cleaning Service Visit,Facilities,2195.71
+P038,Pest Control Visit,Facilities,19134.75
+P039,HVAC Service Visit,Facilities,19262.94
+P040,Security Guard Shift,Facilities,3645.59
+P041,Courier Parcel,Logistics,7286.65
+P042,Pallet Freight,Logistics,8382.11
+P043,Same-day Delivery,Logistics,4196.33
+P044,Warehouse Storage Day,Logistics,13124.77
+P045,Packing Material Kit,Logistics,6520.13
+P046,Cold-chain Box,Logistics,3413.43
+P047,Forklift Hire Hour,Logistics,8227.65
+P048,Container Haulage,Logistics,11029.99
+P049,Customs Clearance,Logistics,3256.92
+P050,Last-mile Delivery,Logistics,4882.23
+P051,Consulting Hour,Professional Services,59733.21
+P052,Legal Review Hour,Professional Services,40743.29
+P053,Audit Support Day,Professional Services,29095.50
+P054,Training Day,Professional Services,33466.67
+P055,Translation Page Set,Professional Services,11655.23
+P056,Recruitment Fee,Professional Services,17358.35
+P057,Tax Advisory Hour,Professional Services,23594.71
+P058,Valuation Report,Professional Services,37356.98
+P059,Architecture Review Day,Professional Services,17656.31
+P060,Data Migration Day,Professional Services,17111.96

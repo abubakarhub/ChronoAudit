@@ -1,0 +1,17 @@
+# Blueprint palette: dark navy navigation, warm off-white background, teal highlights.
+[theme]
+base = "light"
+primaryColor = "#0F8B8D"
+backgroundColor = "#FAF7F2"
+secondaryBackgroundColor = "#F1EEE7"
+textColor = "#1B2A41"
+borderColor = "#D9D4CA"
+
+[theme.sidebar]
+backgroundColor = "#14213D"
+secondaryBackgroundColor = "#22325A"
+textColor = "#E8E4DA"
+borderColor = "#34466F"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,17 @@
+# Local environment and build output
+.venv/
+__pycache__/
+.pytest_cache/
+warehouse/
+
+# Secrets: never commit credentials or tokens
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

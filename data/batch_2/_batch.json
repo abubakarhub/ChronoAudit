@@ -1,0 +1,11 @@
+{
+  "batch_id": "batch_2",
+  "recorded_at": "2026-02-10 18:00:00",
+  "seed": 42,
+  "scale": 1.0,
+  "row_counts": {
+    "invoice_lines": 80,
+    "payments": 75,
+    "expenses": 177
+  }
+}
