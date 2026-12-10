@@ -130,9 +130,29 @@ def dept_clause(column: str, depts: tuple) -> str:
     return f"AND (len($depts::VARCHAR[]) = 0 OR list_contains($depts::VARCHAR[], {column}))"
 
 
-if not config.DB_PATH.exists():
-    st.error("No warehouse found. Run `python -m src.pipeline.run all` first, then reload this page.")
-    st.stop()
+@st.cache_resource(show_spinner="First start: building the demo warehouse from the synthetic data (about 10 seconds)...")
+def ensure_warehouse() -> bool:
+    """A hosted copy (e.g. Streamlit Community Cloud) starts without the git-ignored warehouse,
+    so build it once per server from the committed CSVs. Locally it already exists and this is a no-op."""
+    if config.DB_PATH.exists():
+        return True
+    from src.generate_data import write_dataset
+    from src.pipeline import run as pipeline
+
+    if not (config.DATA_DIR / "batch_1" / "_batch.json").exists():
+        write_dataset(config.DATA_DIR, seed=config.SEED)
+    con = db.connect()
+    try:
+        pipeline.run_all(con, config.SEED)
+    except Exception:
+        con.close()
+        config.DB_PATH.unlink(missing_ok=True)  # never leave a half-built warehouse behind
+        raise
+    con.close()
+    return True
+
+
+ensure_warehouse()
 
 snapshots = q("SELECT DISTINCT snapshot_id, as_of FROM snapshot_manifest ORDER BY as_of")
 if snapshots.empty:
